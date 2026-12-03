@@ -1,0 +1,122 @@
+/* Public layouts respond to available reading space, not only device width. */
+.experience-site .site-header nav { max-height:calc(100dvh - 112px); overflow-y:auto; overscroll-behavior:contain; scrollbar-width:thin; scrollbar-color:#7b8c98 #e9e9df; }
+.story-intro-layout>*,.story-card,.contact-panel>*,.form-grid>*,.login-grid>* { min-width:0; }
+.story-content :is(h2,h3,h4),.contact-panel h2,.inner-breadcrumb { overflow-wrap:anywhere; }
+.story-content :is(table,iframe),.form-grid :is(input,textarea) { max-width:100%; }
+.inner-breadcrumb { flex-wrap:wrap; }
+.narration-transcript { max-height:calc(100dvh - 32px); }
+.transcript-heading>div { min-width:0; }
+.transcript-heading h2 { overflow-wrap:anywhere; }
+.transcript-heading>button,.narration-dock-head>button { min-width:44px; min-height:44px; flex-shrink:0; }
+
+@media(max-width:1100px) {
+    .story-columns-4 { grid-template-columns:repeat(2,minmax(0,1fr)); row-gap:35px; }
+    .story-columns-4>.story-card:nth-child(odd) { padding-left:0; border-left:0; }
+}
+
+@media(min-width:901px) and (max-width:999px) {
+    .experience-site .gospel-world-hero { min-height:720px; height:auto; padding-inline:5vw; }
+    .experience-site .gospel-world-hero .narrated-center h1 { font-size:4.9vw; }
+    .gospel-world-hero .narrated-center { width:52%; margin-top:0; }
+    .gospel-world-hero .hero-world-stage { width:58vw; height:min(600px,82svh); top:52%; right:-2vw; }
+}
+
+@media(max-width:900px) {
+    .experience-site .gospel-world-hero { display:flex; flex-direction:column; align-items:center; height:auto; padding:130px 24px 28px; }
+    .gospel-world-hero .hero-coordinate { display:none; }
+    .gospel-world-hero .narrated-center { order:0; width:100%; max-width:700px; margin:0; text-align:center; }
+    .experience-site .gospel-world-hero .narrated-center h1 { font-size:clamp(1.75rem,8.5vw,4.7rem); line-height:1.1; }
+    .gospel-world-hero .narrated-center h1>span { white-space:normal; }
+    .gospel-world-hero .narrated-copy { min-height:0; margin:22px auto 0; max-width:520px; }
+    .gospel-world-hero .narrated-description { padding:0; max-width:520px; font-size:1rem; line-height:1.75; }
+    .gospel-world-hero .hero-listen { min-height:54px; margin-top:24px; font-size:.875rem; }
+    .gospel-world-hero .listen-note { font-size:.75rem; margin:10px auto 0; line-height:1.6; }
+    .gospel-world-hero .hero-world-stage { order:1; position:relative; width:calc(100% + 48px); max-width:620px; height:clamp(340px,84vw,540px); flex-shrink:0; margin:20px 0 0; right:auto; top:auto; transform:none; }
+    .gospel-world-hero .narrated-bottom { order:2; width:100%; position:relative; inset:auto; margin-top:22px; flex-wrap:wrap; justify-content:center; gap:12px 28px; align-items:center; }
+    .gospel-world-hero .narrated-bottom>a,.gospel-world-hero .transcript-trigger { display:inline-flex; align-items:center; min-height:44px; font-size:.78rem; max-width:100%; }
+    .story-columns-3 { grid-template-columns:1fr; gap:28px; }
+    .story-columns-3>.story-card { border:0; border-top:1px solid #89969b4d; padding:28px 0 0; }
+    .story-content :is(.story-formats,.story-pillars) .story-card { border-color:#8196a14d; }
+}
+
+@media(max-width:760px) {
+    .experience-site :is(input:not([type=checkbox]):not([type=range]),textarea,select) { font-size:16px; min-height:48px; }
+    .experience-site .form-grid { grid-template-columns:minmax(0,1fr); }
+    .form-grid label { min-width:0; }
+    .form-grid>.button { width:100%; }
+    .experience-site .inner-form-wrap { padding:30px 20px; }
+    .experience-site .contact-panel h2 { font-size:clamp(1.8rem,7.5vw,2.4rem); }
+    .story-participant-link { flex-wrap:wrap; min-height:44px; row-gap:6px; }
+    .story-intro-copy a { display:inline-flex; align-items:center; min-height:44px; line-height:1.5; }
+    .pillar-story-intro { display:block; }
+    .pillar-story-intro>p { margin-top:22px; max-width:520px; }
+    .pillar-scene { grid-template-columns:minmax(0,1fr); gap:24px; }
+    .pillar-image { min-height:0; aspect-ratio:4/3; max-height:460px; }
+    .pillar-scene-copy { padding:0; max-width:600px; }
+    .pillar-visit { min-height:48px; }
+    .experience-site .footer-grid>div>a:not(.brand) { display:flex; align-items:center; min-height:44px; margin-block:0; }
+    .experience-site .footer-bottom>a { display:inline-flex; align-items:center; min-height:44px; }
+    .experience-site .small-button { min-height:44px; display:inline-flex; align-items:center; justify-content:center; }
+}
+
+@media(max-width:600px) {
+    .experience-site .motion-header { width:calc(100% - 24px); max-width:calc(100% - 24px); top:12px; }
+    .experience-site .motion-header .nav-bar { display:grid; grid-template-columns:minmax(96px,1fr) 48px 58px 96px; width:100%; gap:2px; }
+    .experience-site .motion-header .brand { width:100%; min-width:0; padding-inline:8px; }
+    .experience-site .motion-header .brand img { width:100%; max-width:122px; }
+    .experience-site .motion-header .menu-toggle,.experience-site .motion-header .header-portal,.experience-site .motion-header .header-start { min-width:44px; width:100%; padding-inline:5px; font-size:.75rem; }
+    .experience-site .motion-header .menu-word,.experience-site .motion-header .header-star { display:none; }
+    .experience-site .motion-header:has(.open) { width:calc(100% - 24px); }
+    .experience-site .motion-header:has(.open) .nav-bar { grid-template-columns:minmax(100px,1fr) 64px; }
+    .experience-site .site-header nav.open { padding:14px; }
+    .experience-site .site-header .nav-link { font-size:1rem; min-height:48px; padding:12px 9px; letter-spacing:-.025em; }
+    .experience-site .site-header .portal-link { min-height:48px; margin-top:14px; }
+    .experience-site .gospel-world-hero { padding:118px 20px 24px; }
+    .gospel-world-hero .hero-world-stage { width:calc(100% + 40px); }
+    .gospel-world-hero .narrated-bottom { gap:6px 22px; }
+    .experience-site .about-afterword { grid-template-columns:minmax(0,1fr); gap:30px; }
+    .experience-site .about-section .manifesto-heading { font-size:clamp(2rem,8vw,2.7rem); }
+    .inner-breadcrumb { gap:8px; font-size:.7rem; }
+    .story-photograph figcaption { flex-wrap:wrap; gap:5px 15px; font-size:.65rem; }
+    .narration-controls { display:grid; grid-template-columns:auto minmax(0,1fr); gap:12px; }
+    .narration-time { justify-self:end; }
+    .volume-label { grid-column:1/-1; margin:0; width:100%; justify-content:space-between; min-height:32px; }
+    .volume-label>span { display:inline; font-size:.75rem; }
+    .experience-site .narration-dock .volume-label input { width:min(160px,50vw); }
+    .narration-dock { max-height:calc(100dvh - 28px); overflow-y:auto; }
+}
+
+@media(max-width:480px) {
+    .story-columns-4 { grid-template-columns:minmax(0,1fr); row-gap:28px; }
+    .story-columns-4>.story-card:nth-child(n) { padding:25px 0 0; border:0; border-top:1px solid #89969b4d; }
+    .story-content .story-pillars .story-card h3 { font-size:1.65rem; }
+    .story-gathering-grid { grid-template-columns:minmax(0,1fr); gap:0; }
+    .story-gathering-grid>div { padding:24px 0; }
+    .story-gathering-grid>div div { font-size:.94rem; }
+    .experience-site .content-icon { max-width:100%; }
+    .pillar-chapters { gap:16px; }
+    .pillar-chapters>a { font-size:.8rem; gap:7px; }
+}
+
+@media(max-width:360px) {
+    .experience-site .motion-header .nav-bar { grid-template-columns:minmax(88px,1fr) 44px 52px 80px; }
+    .experience-site .motion-header .header-portal,.experience-site .motion-header .header-start { font-size:.7rem; }
+    .experience-site .motion-header .header-roll-line { gap:4px; }
+    .experience-site .gospel-world-hero { padding-inline:18px; }
+    .gospel-world-hero .hero-world-stage { width:calc(100% + 36px); }
+    .experience-site .gospel-world-hero .narrated-description { font-size:.94rem; }
+    .experience-site.is-inner .story-intro h1 { font-size:2.7rem; overflow-wrap:anywhere; }
+    .experience-site .inner-form-wrap { padding-inline:16px; }
+}
+
+@media(max-height:500px) and (min-width:640px) and (max-width:900px) {
+    .experience-site .gospel-world-hero { display:flex; flex-direction:row; align-items:center; min-height:600px; padding:120px 5vw 100px; }
+    .gospel-world-hero .narrated-center { width:50%; text-align:left; }
+    .experience-site .gospel-world-hero .narrated-center h1 { font-size:4.5vw; }
+    .gospel-world-hero .narrated-copy { margin-inline:0; }
+    .gospel-world-hero .narrated-description { font-size:.94rem; }
+    .gospel-world-hero .hero-world-stage { position:absolute; width:55vw; height:470px; right:-2vw; top:52%; transform:translateY(-50%); margin:0; }
+    .gospel-world-hero .gospel-source { width:95px; }
+    .gospel-world-hero .world-caption { bottom:0; }
+    .gospel-world-hero .narrated-bottom { position:absolute; left:5vw; right:5vw; bottom:20px; width:auto; margin:0; justify-content:space-between; }
+}

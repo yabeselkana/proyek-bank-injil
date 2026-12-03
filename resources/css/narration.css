@@ -1,0 +1,80 @@
+.narrated-hero {
+    position: relative; min-height: 760px; height: 100svh; isolation: isolate; overflow: hidden;
+    background: #070b10; display: grid; place-items: center; cursor: pointer; border-bottom: 1px solid #e6c58820;
+}
+.particle-universe { position: absolute; inset: 0; z-index: -2; pointer-events: none; }
+.particle-universe canvas { width: 100%; height: 100%; display: block; opacity: 0; transition: opacity 1.4s; }
+.particles-ready .particle-universe canvas { opacity: 1; }
+.particle-fallback {
+    position: absolute; width: min(850px,100%); height: 70%; left: 50%; top: 15%; transform: translateX(-50%);
+    background-image: radial-gradient(circle,#d1a85b88 .7px,transparent 1px),radial-gradient(circle,#86b9e677 .6px,transparent 1px);
+    background-size: 13px 17px,19px 11px; mask-image: radial-gradient(ellipse,#000 0,transparent 68%); opacity: .65;
+}
+.particles-ready .particle-fallback { opacity: 0; }
+.hero-scanline { position: absolute; inset: 0; pointer-events: none; z-index: -1; opacity: .08; background: repeating-linear-gradient(0deg,transparent 0,transparent 3px,#9baebd30 4px); }
+.hero-coordinate { position: absolute; top: 135px; font-family: 'Courier New',monospace; font-size: .64rem; color: #84949d; line-height: 1.65; letter-spacing: .025em; }
+.hero-coordinate>span { display: block; }.hero-coordinate>span:first-child { color: #c2cbd0; }
+.coordinate-left { left: 42px; }.coordinate-right { right: 42px; text-align: right; }
+.narrated-center { width: min(1200px,calc(100% - 70px)); text-align: center; position: relative; z-index: 2; margin-top: 68px; }
+.narrated-eyebrow { color: #a9b9c2; font-family: 'Courier New',monospace; font-size: .7rem; letter-spacing: .13em; margin-bottom: 24px; }
+.experience-site .narrated-center h1 { font-size: clamp(4.5rem,9.1vw,9rem); letter-spacing: -.08em; line-height: .94; font-weight: 750; color: #edf0ea; text-shadow: 0 0 50px #e9bd5d17; }
+.narrated-center h1>span { display: block; white-space: nowrap; }.narrated-center h1>span+span { color: #ebc987; }
+.narrated-copy { position: relative; min-height: 68px; max-width: 650px; margin: 25px auto 0; }
+.narrated-description { color: #a1aeb8; font-size: .94rem; max-width: 490px; margin: 0 auto; line-height: 1.8; }
+.narrated-hero[data-state=playing] .narrated-description { visibility: hidden; }
+.hero-listen { display: inline-flex; align-items: center; justify-content: center; gap: 14px; color: #e9dfc8; font-size: .85rem; background: #111c2580; border: 1px solid #bfa36f60; border-radius: 40px; padding: 9px 21px 9px 10px; margin-top: 30px; backdrop-filter: blur(8px); transition: background .2s,border-color .2s; min-width: 250px; }
+.hero-listen:hover { border-color: #efc66e; background: #273142bb; }.hero-listen:disabled { cursor: progress; }
+.listen-symbol { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; border: 1px solid #dac38650; color: #edca88; }
+.listen-symbol svg { width: 19px; height: 19px; }
+.listen-wave,.dock-wave { display: inline-flex; align-items: center; gap: 3px; height: 18px; }
+.listen-wave i,.dock-wave i { width: 2px; height: 6px; border-radius: 2px; background: #e6bf76; }
+.listen-wave i:nth-child(2),.dock-wave i:nth-child(2) { height: 14px; }.listen-wave i:nth-child(3),.dock-wave i:nth-child(3){height:10px}.dock-wave i:nth-child(4){height:17px}
+.listen-note { display: block; font-size: .7rem; color: #73828d; margin-top: 15px; }
+.narrated-hero[data-state=playing] .listen-wave i,.narration-dock[data-state=playing] .dock-wave i { animation: narrative-wave .75s ease-in-out infinite alternate; }
+.narrated-hero[data-state=playing] .listen-wave i:nth-child(2),.narration-dock[data-state=playing] .dock-wave i:nth-child(2n) { animation-delay: -.25s; }
+.narrated-hero[data-state=playing] .hero-listen { border-color: #f0c66b88; background: #253243a0; }
+.narrated-bottom { position: absolute; bottom: 35px; left: 42px; right: 42px; display: flex; align-items: flex-end; justify-content: space-between; gap: 25px; font-size: .66rem; font-family: 'Courier New',monospace; color: #8394a0; z-index: 3; }
+.narrated-bottom>a { color: #d0d6d7; font-family: Inter,sans-serif; font-size: .8rem; display: inline-flex; gap: 20px; align-items: center; }
+.narrated-bottom>a>span { color: var(--gold); font-size: 1.2rem; }
+.transcript-trigger { color: #a5b4bd; background: none; font-family: inherit; font-size: .7rem; padding: 0; }
+.transcript-trigger>span { margin-left: 10px; color: var(--gold); }
+.hero-live-caption { position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: 100%; text-align: center; font-size: .94rem; line-height: 1.7; color: #e0dfd5; text-shadow: 0 2px 8px #000; pointer-events: none; }
+.program-exploration { padding: 60px 0 85px; background: #12191f; position: relative; }
+.program-exploration .journey-console { margin-top: 15px; }.program-exploration .program-result { min-height: 100px; }
+.narration-dock { position: fixed; bottom: 22px; right: 22px; width: 365px; max-width: calc(100% - 32px); z-index: 95; background: #101d2af0; border: 1px solid #b19b6f60; border-radius: 12px; padding: 18px 19px 14px; box-shadow: 0 18px 60px #0007; backdrop-filter: blur(18px); color: #e9eee9; }
+.narration-dock[hidden] { display: none; }
+.narration-dock-head { display: flex; align-items: center; gap: 12px; margin-bottom: 15px; }.narration-dock-head>div { flex: 1; }.narration-dock-head strong { font-size: .8rem; font-weight: 550; display: block; }.narration-dock-head [role=status] { display: block; font-size: .66rem; color: #93a5b8; margin-top: 3px; line-height: 1.5; }
+.narration-dock-head>button { font-size: 1.5rem; line-height: 1; background: transparent; color: #b7c6d0; align-self: flex-start; padding: 2px 0 6px 9px; }
+.dock-wave { width: 28px; flex-shrink: 0; }
+.experience-site .narration-dock input[type=range] { display: block; width: 100%; height: 4px; border: 0; padding: 0; margin: 0; accent-color: #edc479; background: #35414f; border-radius: 0; cursor: pointer; }
+.narration-controls { display: flex; align-items: center; gap: 12px; margin-top: 13px; }
+.narration-play { background: #e3bf79; border-radius: 4px; color: #142436; font-size: .7rem; padding: 7px 13px; min-width: 53px; }
+.narration-play:disabled { opacity: .5; cursor: progress; }
+.narration-time { font-family: 'Courier New',monospace; color: #b5c3cf; font-size: .65rem; white-space: nowrap; }
+.volume-label { display: flex; align-items: center; gap: 8px; margin-left: auto; color: #899caf; }.volume-label>span { font-size: .6rem; }.experience-site .narration-dock .volume-label input { width: 58px; }
+.dock-transcript { display: block; background: transparent; color: #b5c3ce; font-size: .64rem; border-top: 1px solid #a5b5c31a; margin-top: 13px; padding: 10px 0 0; width: 100%; text-align: left; }
+.narration-transcript { width: min(720px,calc(100% - 36px)); max-height: 82svh; margin: auto; border: 1px solid #d0af6b55; border-radius: 10px; background: #12202d; color: #e8eee9; padding: 36px; overflow: auto; box-shadow: 0 30px 100px #0008; }
+.narration-transcript::backdrop { background: #050a12bf; backdrop-filter: blur(6px); }
+.transcript-heading { display: flex; gap: 25px; align-items: flex-start; justify-content: space-between; margin-bottom: 25px; }.transcript-heading .eyebrow { margin-bottom: 13px; }.experience-site .transcript-heading h2 { font-size: 2rem; letter-spacing: -.05em; }.transcript-heading>button { background: none; color: #a7bbc9; font-size: 2rem; padding: 0 0 5px 10px; line-height: 1; }
+.narration-transcript .prose { font-size: 1rem; line-height: 1.85; color: #b7c5cf; }
+.noscript-narration { position: absolute; bottom: 90px; left: 50%; transform: translateX(-50%); }.noscript-narration p { font-size: .8rem; }
+@keyframes narrative-wave { to { transform: scaleY(.35); opacity: .55; } }
+@media(min-width:1600px) { .experience-site .narrated-center h1 { font-size: 10rem; } }
+@media(max-width:900px) {
+    .hero-coordinate { top: 130px; font-size: .55rem; }.coordinate-left { left: 28px; }.coordinate-right { right: 28px; }
+    .narrated-center { width: calc(100% - 40px); }.experience-site .narrated-center h1 { font-size: 9.3vw; }
+    .narrated-bottom { left: 28px; right: 28px; bottom: 28px; }.narrated-bottom>span { display: none; }.narrated-bottom>a { font-size: .75rem; }.narrated-copy { min-height: 92px; }
+}
+@media(max-width:600px) {
+    .narrated-hero { min-height: 730px; height: 100svh; }.narrated-center { margin-top: 18px; width: calc(100% - 32px); }.experience-site .narrated-center h1 { font-size: 9.5vw; line-height: 1; }
+    .hero-coordinate { top: 102px; font-size: .48rem; color: #72818c; }.coordinate-left { left: 22px; }.coordinate-right { right: 22px; }.hero-coordinate span { max-width: 140px; }
+    .narrated-eyebrow { font-size: .54rem; letter-spacing: .055em; margin-bottom: 25px; }.narrated-description { font-size: .9rem; padding-inline: 20px; max-width: 335px; margin-top: 0; }.narrated-copy { margin-top: 23px; min-height: 110px; }
+    .hero-listen { margin-top: 28px; min-width: 245px; font-size: .8rem; }.listen-note { font-size: .63rem; max-width: 220px; margin: 15px auto 0; }
+    .narrated-bottom { left: 22px; right: 22px; bottom: 25px; gap: 15px; }.narrated-bottom>a { font-size: .66rem; gap: 10px; }.transcript-trigger { font-size: .58rem; max-width: 130px; text-align: right; }.transcript-trigger span { margin-left: 3px; }
+    .hero-live-caption { font-size: .85rem; width: calc(100% - 24px); }.narrated-hero[data-state=playing] .listen-note { opacity: 0; }
+    .narration-dock { bottom: 14px; right: 16px; left: 16px; width: auto; max-width: none; padding: 15px; }.narration-dock-head strong { font-size: .75rem; }.narration-dock-head [role=status] { font-size: .63rem; }
+    .narration-transcript { padding: 25px; }.experience-site .transcript-heading h2 { font-size: 1.7rem; }.narration-transcript .prose { font-size: .94rem; }
+    .program-exploration { padding: 40px 0 60px; }
+}
+@media(max-width:360px) { .narrated-eyebrow { font-size: .48rem; }.hero-coordinate { font-size: .4rem; }.volume-label>span { display: none; }.narration-time { font-size: .61rem; } }
+@media(prefers-reduced-motion:reduce) { .listen-wave i,.dock-wave i { animation: none!important; }.particle-universe canvas { transition: none; } }

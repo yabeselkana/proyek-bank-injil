@@ -1,0 +1,1 @@
+<span class="header-ink" aria-hidden="true">@for($bubble = 0; $bubble < 8; $bubble++)<i class="ink-{{ $bubble < 4 ? 'gold' : 'blue' }}" style="--bubble:{{ $bubble % 4 }}"></i>@endfor</span><span class="header-roll"><span class="header-roll-line">{{ $slot }}</span><span class="header-roll-line" aria-hidden="true">{{ $slot }}</span></span>

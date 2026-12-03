@@ -1,0 +1,19 @@
+<?php
+
+return [
+    'brand' => ['title' => 'PROYEK BANK INJIL', 'eyebrow' => 'Injil. Roh. Kerajaan.', 'description' => 'Bukan denominasi, tetapi gerakan pewartaan Kristus dan Kerajaan-Nya.', 'image' => '/images/logo-pbi.png'],
+    'hero' => ['eyebrow' => 'SEBUAH GERAKAN. SEBUAH PANGGILAN.', 'title' => 'Dari dunia yang gelap, menuju terang Kerajaan.', 'description' => 'Mengenal Kristus. Menghidupi Injil. Membawa terang bagi dunia. Sebuah perjalanan iman yang dimulai dari hati, dan menjangkau sampai ke ujung bumi.', 'button_label' => 'Mulai perjalananmu', 'button_url' => '/kpbi'],
+    'verse' => ['title' => 'Terang itu bercahaya di dalam kegelapan dan kegelapan itu tidak menguasainya.', 'eyebrow' => 'YOHANES 1:5'],
+    'about' => ['eyebrow' => 'TENTANG PROYEK BANK INJIL', 'title' => 'Injil bukan sekadar untuk didengar. Tetapi untuk dihidupi.', 'description' => 'Proyek BANK Injil adalah rumah bersama bagi siapa pun yang rindu hidup dalam Injil Kerajaan Allah. Kami menghubungkan pengajaran, komunitas, dan kesaksian agar iman terasa nyata di tengah kehidupan.', 'body' => '<p>BANK Injil adalah Berita, Ajaran, Nasihat, dan Kepemimpinan. Proyek berarti gerakan nyata di bumi.</p>', 'button_label' => 'Kenali gerakan kami', 'button_url' => '/about', 'image' => 'media/156-WhatsApp-Image-2026-04-03-at-09.01.10.jpeg'],
+    'pillars' => ['eyebrow' => 'TIGA PILAR PELAYANAN', 'title' => 'Satu panggilan. Banyak jalan untuk bertumbuh.', 'description' => 'Belajar, bersekutu, dan menemukan jawaban dalam terang Injil Kerajaan Allah.'],
+    'kpbi' => ['eyebrow' => 'BELAJAR & DIPERLENGKAPI', 'title' => 'KPBI', 'description' => 'Kursus Proyek BANK Injil', 'body' => '<p>Belajar kepada Kristus, diperlengkapi, dan diutus. Berpindah dari “percaya” menjadi “dapat dipercaya”.</p>', 'button_label' => 'Jelajahi KPBI', 'button_url' => '/kpbi'],
+    'pipa' => ['eyebrow' => 'BERSEKUTU & DIKUATKAN', 'title' => 'PIPA', 'description' => 'Pertemuan Ibadah Para Abdi', 'body' => '<p>Memikul kuk Kristus, menemukan nilai kekal, dan mengalami sukacita baru untuk kembali diutus.</p>', 'button_label' => 'Temukan persekutuan', 'button_url' => '/pipa'],
+    'abim' => ['eyebrow' => 'BERTANYA & DITERANGI', 'title' => 'ABIM', 'description' => 'Anda Bertanya, Injil Menjawab', 'body' => '<p>Membawa pertanyaan kehidupan dan persoalan zaman ke dalam terang Injil Kerajaan Allah.</p>', 'button_label' => 'Temukan jawaban', 'button_url' => '/abim'],
+    'gathering' => ['eyebrow' => 'BERTUMBUH DALAM PERSEKUTUAN', 'title' => 'Iman hidup ketika kita berjalan bersama.', 'description' => 'Ada tempat untukmu. Mari belajar, berdoa, dan saling meneguhkan dalam persekutuan yang berpusat pada Kristus.', 'button_label' => 'Lihat semua jadwal', 'button_url' => '/jadwal'],
+    'testimonials' => ['eyebrow' => 'KISAH DALAM PERJALANAN', 'title' => 'Terang yang mengubah kehidupan.'],
+    'journal' => ['eyebrow' => 'KABAR & RENUNGAN', 'title' => 'Benih kebenaran untuk kehidupan.', 'description' => 'Renungan, kesaksian, dan kabar terbaru dari perjalanan Proyek BANK Injil.', 'button_label' => 'Semua tulisan', 'button_url' => '/blog'],
+    'support' => ['eyebrow' => 'AMBIL BAGIAN DALAM PANGGILAN INI', 'title' => 'Mari membawa terang. Bersama.', 'description' => 'Kesetiaan membutuhkan penopang. Melalui doa, tenaga, dan dukungan, kita dapat menjangkau lebih banyak kehidupan.', 'button_label' => 'Dukung pelayanan', 'button_url' => '/support'],
+    'contact' => ['title' => 'Mari terhubung.', 'description' => 'Sampaikan pertanyaan, kerinduan belajar, atau keinginan untuk mengambil bagian dalam pelayanan.', 'button_label' => 'WhatsApp', 'button_url' => 'https://wa.me/6281228457847', 'body' => '<p>info@proyekbankinjil.com</p>'],
+    'social-youtube' => ['title' => 'YouTube', 'button_url' => 'https://www.youtube.com/@proyekbankinjil/streams'],
+    'social-telegram' => ['title' => 'Telegram', 'button_url' => 'https://t.me/proyekbankinjil'],
+];
